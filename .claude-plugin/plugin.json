@@ -1,0 +1,21 @@
+{
+  "name": "litmiq",
+  "displayName": "Litmiq MCP Security",
+  "version": "1.0.0",
+  "description": "Check the security grade and findings of an MCP server or AI agent repository before you connect it.",
+  "author": {
+    "name": "Litmiq",
+    "email": "hello@litmiq.com",
+    "url": "https://litmiq.com/"
+  },
+  "homepage": "https://litmiq.com/mcp",
+  "repository": "https://github.com/litmiq/mcp-security-server",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "security",
+    "mcp-security",
+    "ai-agents"
+  ],
+  "privacyPolicyUrl": "https://litmiq.com/privacy"
+}

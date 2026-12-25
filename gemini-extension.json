@@ -1,10 +1,11 @@
 {
   "name": "litmiq-mcp-security-server",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Security scores for AI agents and MCP servers. Runs static security scans of public GitHub MCP server and AI agent repositories and returns a 0-100 score and an A+ to F grade.",
   "mcpServers": {
     "litmiq": {
-      "httpUrl": "https://litmiq.com/api/mcp"
+      "type": "http",
+      "url": "https://litmiq.com/api/mcp"
     }
   }
 }

@@ -22,11 +22,30 @@ The scanner reads public repository files only. It never executes the code it re
 
 ## Connect
 
-Claude Code:
+### Claude Code plugin
+
+Adds the Litmiq tools and a skill that checks a server before you connect it. Inside Claude Code:
+
+```text
+/plugin marketplace add litmiq/mcp-security-server
+/plugin install litmiq@litmiq
+```
+
+Then ask "Is microsoft/playwright-mcp safe to connect?" or run `/litmiq:check-mcp-server`.
+
+To add only the server, without the plugin:
 
 ```bash
 claude mcp add --transport http litmiq https://litmiq.com/api/mcp
 ```
+
+### Gemini CLI extension
+
+```bash
+gemini extensions install https://github.com/litmiq/mcp-security-server
+```
+
+### Cursor and other clients
 
 Cursor (`.cursor/mcp.json`), or any client that supports remote Streamable HTTP servers:
 
@@ -53,6 +72,10 @@ Clients that only support local stdio servers can bridge to the remote endpoint 
 }
 ```
 
+## Privacy
+
+The tools send Litmiq the repository name or search text in each call. Your own code, config files and conversation are not sent. See the [privacy policy](https://litmiq.com/privacy).
+
 ## Example prompts
 
 - "Scan modelcontextprotocol/servers with Litmiq and summarize the high-severity findings."
@@ -66,6 +89,7 @@ Clients that only support local stdio servers can bridge to the remote endpoint 
 - Benchmark report: https://litmiq.com/report/mcp-security-2026/
 - MCP security checklist: https://litmiq.com/mcp-security-checklist/
 - GitHub Action: https://github.com/litmiq/mcp-security-scanner
+- VS Code and Cursor extension: https://github.com/litmiq/vscode-litmiq
 - Privacy: https://litmiq.com/privacy
 - Terms: https://litmiq.com/terms
 

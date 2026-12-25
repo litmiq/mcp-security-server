@@ -1,0 +1,17 @@
+{
+  "name": "litmiq",
+  "owner": {
+    "name": "Litmiq",
+    "email": "hello@litmiq.com"
+  },
+  "description": "Security tools for MCP servers and AI agents, from Litmiq.",
+  "plugins": [
+    {
+      "name": "litmiq",
+      "source": "./",
+      "description": "Check the security grade and findings of an MCP server or AI agent repository before you connect it.",
+      "category": "security",
+      "homepage": "https://litmiq.com/mcp"
+    }
+  ]
+}

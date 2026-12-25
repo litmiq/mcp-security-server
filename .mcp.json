@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "litmiq": {
+      "type": "http",
+      "url": "https://litmiq.com/api/mcp"
+    }
+  }
+}
