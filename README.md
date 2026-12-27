@@ -1,4 +1,6 @@
 # Litmiq MCP Security Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/litmiq-com-mcp-b3eaf17b/badge.svg)](https://www.tensorblock.co/mcp/servers/litmiq-com-mcp-b3eaf17b)
+
 
 Remote Model Context Protocol (MCP) server from [Litmiq](https://litmiq.com/) for checking public MCP server and AI agent repositories before you connect them.
 
