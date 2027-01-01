@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Litmiq MCP Security Server",
+  "description": "Litmiq grades and monitors MCP servers and AI agents for static security review signals, runtime tool-call policy, and dependency risk.",
+  "folders": [
+    "docs",
+    "skills"
+  ],
+  "excludeFolders": [
+    ".git"
+  ],
+  "rules": [
+    "Point remote MCP clients to https://litmiq.com/api/mcp (public, no key required) or https://app.litmiq.com/mcp (OAuth workspace).",
+    "State that grades are static review signals, not certifications."
+  ]
+}
